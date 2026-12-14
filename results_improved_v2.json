@@ -1,0 +1,18 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, follow these steps:\n\n1. **Mix:** Combine 1 part coarse-ground coffee with 8 parts cold water.\n2. **Steep:** Place the mixture in the fridge to steep for 12–16 hours, then strain.\n3. **Serve:** Serve the chilled cold brew over ice. \n\nYou can add water or milk to taste—start with a small amount and adjust the strength to your preference!",
+    "input_tokens": 270,
+    "output_tokens": 97,
+    "latency_s": 48.98,
+    "retrieval_latency_s": 0.003
+  },
+  {
+    "question": "How long can I keep Daily Brew cold brew after opening?",
+    "answer": "Once opened, you should finish your Daily Brew cold brew within 7 days. Be sure to keep it refrigerated at 2–6°C!",
+    "input_tokens": 235,
+    "output_tokens": 30,
+    "latency_s": 110.46,
+    "retrieval_latency_s": 0.0025
+  }
+]

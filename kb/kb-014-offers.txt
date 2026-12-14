@@ -1,0 +1,3 @@
+id: kb-014
+topic: offers
+text: Current discounts and promotional codes are shown on the Daily Brew website. Check the offer terms, eligible products, and validity dates before placing an order; an expired offer may not apply.

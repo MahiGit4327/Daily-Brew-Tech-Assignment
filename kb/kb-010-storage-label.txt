@@ -1,0 +1,3 @@
+id: kb-010
+topic: storage
+text: Follow the storage instructions printed on each Daily Brew product. If a package is damaged or the product has been stored outside its label directions, contact the support team before consuming it.

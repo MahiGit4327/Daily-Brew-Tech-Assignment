@@ -1,0 +1,3 @@
+id: kb-015
+topic: orders
+text: For a delayed, missing, damaged, or incorrect order, ask the customer for their order number and pass the case to the support team. Do not promise a delivery date, refund, or replacement before support reviews the order.

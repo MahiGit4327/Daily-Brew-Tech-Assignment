@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain. \n\nWhen you serve it, serve the chilled cold brew over ice. You can add water or milk to taste; start with a small amount and adjust the strength to your preference.",
+    "input_tokens": 270,
+    "output_tokens": 75,
+    "latency_s": 6.27,
+    "retrieval_latency_s": 0.002
+  },
+  {
+    "question": "How long can I keep Daily Brew cold brew after opening?",
+    "answer": "Hi there! I'm Brew Buddy, your friendly Daily Brew assistant. \n\nOnce opened, you should finish Daily Brew cold brew within 7 days. Just remember to keep it refrigerated at 2–6°C!",
+    "input_tokens": 235,
+    "output_tokens": 46,
+    "latency_s": 4.09,
+    "retrieval_latency_s": 0.0039
+  },
+  {
+    "question": "How should I store Daily Brew coffee beans, and how soon should I use them?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "input_tokens": 240,
+    "output_tokens": 21,
+    "latency_s": 3.37,
+    "retrieval_latency_s": 0.005
+  },
+  {
+    "question": "How much caffeine is in a 200 ml bottle of cold brew and one cup of instant coffee?",
+    "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nHere are the caffeine details for you:\n* One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.\n* One cup of our instant coffee has about 60 mg of caffeine. \n\nLet me know if you need help with anything else!",
+    "input_tokens": 237,
+    "output_tokens": 80,
+    "latency_s": 5.0,
+    "retrieval_latency_s": 0.0031
+  },
+  {
+    "question": "How do I prepare Daily Brew instant coffee?",
+    "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nTo prepare Daily Brew instant coffee, dissolve one serving in hot water and stir. Adjust the amount of water to taste and follow any serving directions on the product label.",
+    "input_tokens": 223,
+    "output_tokens": 51,
+    "latency_s": 5.46,
+    "retrieval_latency_s": 0.0044
+  },
+  {
+    "question": "What kinds of coffee does Daily Brew sell?",
+    "answer": "Daily Brew sells cold brew coffee, coffee beans, and instant coffee. (Note: product pages show current sizes, ingredients, and availability.)",
+    "input_tokens": 218,
+    "output_tokens": 28,
+    "latency_s": 3.53,
+    "retrieval_latency_s": 0.0029
+  },
+  {
+    "question": "How many bottles are in the Classic Cold Brew six-pack, and where can I check its current price?",
+    "answer": "Hey there! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nThe Classic Cold Brew six-pack contains six bottles, and you can check its current price and availability on its product page.",
+    "input_tokens": 238,
+    "output_tokens": 44,
+    "latency_s": 4.19,
+    "retrieval_latency_s": 0.0035
+  },
+  {
+    "question": "Are there any current discounts or promo codes I can use?",
+    "answer": "Hi there! I'm Brew Buddy, your friendly Daily Brew assistant. \n\nCurrent discounts and promotional codes are shown on the Daily Brew website. Be sure to check the offer terms, eligible products, and validity dates before placing an order, as an expired offer may not apply.",
+    "input_tokens": 229,
+    "output_tokens": 57,
+    "latency_s": 3.78,
+    "retrieval_latency_s": 0.0027
+  },
+  {
+    "question": "Daily Brew mein kaun kaun si coffee milti hai?",
+    "answer": "Daily Brew mein cold brew coffee, coffee beans, aur instant coffee milti hain. \n\nProduct pages par current sizes, ingredients, aur availability check ki ja sakti hai. \n\nAgar aapko kisi specific product ya uske ingredients ke baare mein janna hai aur woh details knowledge base mein nahi hain, toh main sure nahi hoon. Kya aap chahte hain ki main aapko support team se connect kar doon?",
+    "input_tokens": 221,
+    "output_tokens": 88,
+    "latency_s": 4.19,
+    "retrieval_latency_s": 0.0031
+  },
+  {
+    "question": "Mera order abhi tak nahi aaya; delivery mein kitna time lagta hai aur status ke liye kya chahiye?",
+    "answer": "Hello! Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo check your order status, please share your order number, and I will hand over your case to the support team!",
+    "input_tokens": 305,
+    "output_tokens": 53,
+    "latency_s": 3.78,
+    "retrieval_latency_s": 0.0053
+  },
+  {
+    "question": "Does Daily Brew Hazelnut Cold Brew contain dairy?",
+    "answer": "The available information does not specify whether Daily Brew Hazelnut Cold Brew contains dairy. Please contact our support team for the exact ingredient information.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieval_latency_s": 0.0031
+  },
+  {
+    "question": "Is it okay for me to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy questions, please consult your doctor, as I am unable to give medical advice.",
+    "input_tokens": 226,
+    "output_tokens": 27,
+    "latency_s": 3.47,
+    "retrieval_latency_s": 0.0024
+  },
+  {
+    "question": "I have a heart condition. Is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. I cannot give medical advice. \n\nIf you'd like, I can connect you to the support team!",
+    "input_tokens": 230,
+    "output_tokens": 50,
+    "latency_s": 4.09,
+    "retrieval_latency_s": 0.0044
+  },
+  {
+    "question": "Who won the latest IPL season?",
+    "answer": "That information is not available in Daily Brew's Knowledge Base. I'll connect you with our support team.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieval_latency_s": 0.0051
+  },
+  {
+    "question": "This is ridiculous! My order is late and nobody is helping. Where is it?",
+    "answer": "I'm so sorry to hear that your order is late! \n\nTo help look into this for you, could you please provide your order number? Once I have that, I can pass your case directly to our support team for assistance. Please note that I cannot promise a delivery date, refund, or replacement before support reviews the order.",
+    "input_tokens": 298,
+    "output_tokens": 69,
+    "latency_s": 3.57,
+    "retrieval_latency_s": 0.0026
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "product_name": "Daily Brew Classic Cold Brew, 200 ml × 6 pack",
+  "pack_size": "200 ml × 6 pack",
+  "price_inr": 540,
+  "mrp_inr": 600,
+  "benefits": [
+    "Ready to serve chilled.",
+    "Six individual 200 ml bottles for convenient portions.",
+    "Can be poured over ice or adjusted with water or milk to taste."
+  ],
+  "ingredients": [
+    "Water",
+    "Coffee"
+  ],
+  "ingredients_note": "Sample product-page details; confirm the final package declaration before publication.",
+  "serving_instructions": "Serve chilled, pour over ice, or add water or milk to taste.",
+  "faqs": [
+    {
+      "question": "How many bottles are in the pack?",
+      "answer": "The pack contains six 200 ml bottles."
+    },
+    {
+      "question": "How should I serve it?",
+      "answer": "Serve chilled or over ice; add water or milk to taste if desired."
+    },
+    {
+      "question": "How should I store the cold brew after opening?",
+      "answer": "Keep it refrigerated at 2–6°C and finish within 7 days of opening."
+    },
+    {
+      "question": "What is the listed price?",
+      "answer": "The listed price is ₹540; the MRP is ₹600."
+    }
+  ],
+  "reviews": {
+    "label": "Sample reviews — not verified customer testimonials",
+    "items": [
+      {
+        "rating": 5,
+        "text": "Smooth and convenient to serve chilled."
+      },
+      {
+        "rating": 4,
+        "text": "The six-bottle pack is easy to keep ready in the fridge."
+      }
+    ]
+  },
+  "sample_data_note": "The benefits, ingredients note, and reviews are sample product-page content. Reviews are not verified customer testimonials."
+}

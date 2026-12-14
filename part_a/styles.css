@@ -1,0 +1,347 @@
+/* Daily Brew Part A: warm, responsive product-page styling */
+:root {
+  color-scheme: light;
+  --coffee-950: #2f211b;
+  --coffee-800: #51382d;
+  --coffee-700: #704a38;
+  --cream-100: #fffdf8;
+  --cream-200: #f8f1e7;
+  --cream-300: #eee1d0;
+  --ink-muted: #675b54;
+  --accent-soft: #f3e1d3;
+  --focus: #145c8a;
+  --shadow: 0 12px 30px rgba(47, 33, 27, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--cream-200);
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  margin: 0;
+  color: var(--coffee-950);
+  background: var(--cream-200);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 1rem;
+  color: var(--cream-100);
+  background: var(--coffee-950);
+}
+
+header h1 {
+  margin: 0;
+  color: #fff9ee;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.65rem, 7vw, 2.25rem);
+  letter-spacing: 0.035em;
+  line-height: 1.2;
+}
+
+#offer-banner {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid rgba(255, 236, 214, 0.35);
+  border-radius: 0.75rem;
+  color: #fff8ed;
+  background: var(--coffee-700);
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-align: center;
+}
+
+#offer-banner:empty,
+#offer-banner[hidden] {
+  display: none;
+}
+
+main {
+  width: min(100%, 72rem);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+main > section {
+  min-width: 0;
+  margin: 0 0 1rem;
+  padding: 1.1rem;
+  border: 1px solid var(--cream-300);
+  border-radius: 1rem;
+  background: var(--cream-100);
+  box-shadow: var(--shadow);
+}
+
+h2,
+h3 {
+  color: var(--coffee-800);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+h2 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.35rem, 5vw, 1.8rem);
+}
+
+h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.15rem;
+}
+
+p {
+  margin: 0.35rem 0 0.75rem;
+}
+
+#product-selector-heading {
+  margin-bottom: 0.65rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--coffee-800);
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.65rem 2.5rem 0.65rem 0.8rem;
+  border: 1px solid #9b7c69;
+  border-radius: 0.65rem;
+  color: var(--coffee-950);
+  background-color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+#product-section > h2 {
+  margin-bottom: 0.25rem;
+  font-size: clamp(1.6rem, 7vw, 2.35rem);
+}
+
+#product-pack-size {
+  margin: 0 0 1rem;
+  color: var(--ink-muted);
+  font-weight: 550;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+}
+
+dl > div {
+  min-width: 0;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background: var(--cream-200);
+}
+
+dt {
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+dd {
+  margin: 0.15rem 0 0;
+  color: var(--coffee-950);
+  font-size: clamp(1.1rem, 5vw, 1.45rem);
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+#product-price {
+  color: var(--coffee-700);
+}
+
+#product-mrp {
+  color: var(--ink-muted);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+#product-section > section {
+  min-width: 0;
+  margin-top: 1rem;
+  padding: 0.95rem;
+  border: 1px solid var(--cream-300);
+  border-radius: 0.8rem;
+  background: #fff;
+}
+
+#product-benefits,
+#product-ingredients {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+#product-benefits li,
+#product-ingredients li {
+  margin: 0.35rem 0;
+  padding-left: 0.15rem;
+}
+
+#product-section [data-rendered-ingredient-note] {
+  margin: 0.75rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+#product-serving-instructions {
+  margin-bottom: 0;
+}
+
+#product-faqs,
+#product-reviews {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+
+#product-faqs article,
+#product-reviews article {
+  min-width: 0;
+  padding: 0.9rem;
+  border: 1px solid var(--cream-300);
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+#product-faqs article h3 {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+#product-faqs article p,
+#product-reviews article p:last-child {
+  margin-bottom: 0;
+}
+
+#product-reviews > p {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.65rem;
+  color: var(--coffee-800);
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+#product-reviews article p + p {
+  margin-top: 0.5rem;
+  color: var(--coffee-700);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+[data-product-error] {
+  padding: 0.75rem;
+  border-left: 4px solid #a52a2a;
+  color: #702020;
+  background: #fff0ed;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1.25rem 1rem;
+  color: #f8eee3;
+  background: var(--coffee-950);
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 1.5rem;
+  }
+
+  #offer-banner {
+    width: auto;
+    max-width: min(60%, 34rem);
+  }
+
+  main {
+    padding: 1.5rem;
+  }
+
+  main > section {
+    margin-bottom: 1.25rem;
+    padding: 1.4rem;
+  }
+
+  #product-faqs,
+  #product-reviews {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  header {
+    padding-inline: max(2rem, calc((100% - 69rem) / 2));
+  }
+
+  main {
+    padding: 2rem 1.5rem;
+  }
+
+  main > section {
+    padding: 1.75rem;
+  }
+
+  #product-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    align-items: start;
+  }
+
+  #product-section > h2,
+  #product-section > #product-pack-size,
+  #product-section > dl,
+  #product-section > [data-product-error] {
+    grid-column: 1 / -1;
+  }
+
+  #product-section > section[aria-labelledby="serving-heading"] {
+    grid-column: 1 / -1;
+  }
+
+  #product-faqs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

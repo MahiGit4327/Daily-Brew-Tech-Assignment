@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brew | Product</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Daily Brew</h1>
+    <div id="offer-banner" role="status" aria-live="polite"></div>
+  </header>
+
+  <main>
+    <section aria-labelledby="product-selector-heading">
+      <h2 id="product-selector-heading">Choose a product</h2>
+      <label for="product-selector">Product</label>
+      <select id="product-selector" name="product">
+        <option value="classic-cold-brew">Classic Cold Brew</option>
+        <option value="hazelnut-cold-brew">Hazelnut Cold Brew</option>
+      </select>
+    </section>
+
+    <section id="product-section" aria-labelledby="product-name" aria-live="polite">
+      <h2 id="product-name"></h2>
+      <p id="product-pack-size"></p>
+
+      <dl>
+        <div>
+          <dt>Price</dt>
+          <dd id="product-price"></dd>
+        </div>
+        <div>
+          <dt>MRP</dt>
+          <dd id="product-mrp"></dd>
+        </div>
+      </dl>
+
+      <section aria-labelledby="benefits-heading">
+        <h3 id="benefits-heading">Benefits</h3>
+        <ul id="product-benefits"></ul>
+      </section>
+
+      <section aria-labelledby="ingredients-heading">
+        <h3 id="ingredients-heading">Ingredients</h3>
+        <ul id="product-ingredients"></ul>
+      </section>
+
+      <section aria-labelledby="serving-heading">
+        <h3 id="serving-heading">How to serve</h3>
+        <p id="product-serving-instructions"></p>
+      </section>
+    </section>
+
+    <section aria-labelledby="faqs-heading">
+      <h2 id="faqs-heading">Frequently asked questions</h2>
+      <div id="product-faqs"></div>
+    </section>
+
+    <section aria-labelledby="reviews-heading">
+      <h2 id="reviews-heading">Customer reviews</h2>
+      <div id="product-reviews"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Daily Brew</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+id: kb-006
+topic: brewing
+text: Serve chilled cold brew over ice. Customers can add water or milk to taste; start with a small amount and adjust the strength to preference.

@@ -1,0 +1,3 @@
+id: kb-009
+topic: storage
+text: Keep instant coffee sealed in a cool, dry place. Use a clean, dry spoon and close the pack after each use. Follow the best-before date and storage directions on the label.

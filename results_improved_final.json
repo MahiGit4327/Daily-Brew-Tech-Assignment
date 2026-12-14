@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "model_id": "gemini-3.5-flash-lite",
+    "evaluation_datetime": "2026-12-14T17:14:29+05:30",
+    "question_count": 15,
+    "completed_question_count": 15,
+    "question_set_sha256": "c0147e0470996814ce18b0a334b3d93e81c2b5d3e97459ac92deb3046d08fc16",
+    "input_tokens": 4250,
+    "output_tokens": 813,
+    "thought_tokens": 0,
+    "latency_s_total": 63.97,
+    "latency_s_average": 4.2647,
+    "local_fallback_count": 2,
+    "api_request_count": 13
+  },
+  "results": [
+    {
+      "question": "How do I make cold brew at home?",
+      "answer": "Hey there! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nTo make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain. When you're ready to enjoy it, serve your chilled cold brew over ice. You can add water or milk to taste—just start with a small amount and adjust the strength to your preference!",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 300,
+      "output_tokens": 98,
+      "thought_tokens": 0,
+      "latency_s": 5.67,
+      "retrieval_latency_s": 0.0021,
+      "local_fallback": false
+    },
+    {
+      "question": "How long can I keep Daily Brew cold brew after opening?",
+      "answer": "Hi there! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nOnce opened, you should finish Daily Brew cold brew within 7 days (and remember to keep it refrigerated at 2–6°C!).",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 315,
+      "output_tokens": 48,
+      "thought_tokens": 0,
+      "latency_s": 4.8,
+      "retrieval_latency_s": 0.0026,
+      "local_fallback": false
+    },
+    {
+      "question": "How should I store Daily Brew coffee beans, and how soon should I use them?",
+      "answer": "Hey there! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nTo store your Daily Brew coffee beans, keep them in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 320,
+      "output_tokens": 47,
+      "thought_tokens": 0,
+      "latency_s": 4.8,
+      "retrieval_latency_s": 0.0034,
+      "local_fallback": false
+    },
+    {
+      "question": "How much caffeine is in a 200 ml bottle of cold brew and one cup of instant coffee?",
+      "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nAccording to our knowledge base:\n* One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.\n* One cup of our instant coffee has about 60 mg of caffeine.\n\nPlease note that these caffeine amounts are approximate for the stated serving sizes. You can check the current product label or product page for serving-specific information. \n\nIf you have any health-related questions regarding caffeine, please consult your doctor, as these figures do not determine what is suitable for an individual.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 320,
+      "output_tokens": 127,
+      "thought_tokens": 0,
+      "latency_s": 5.32,
+      "retrieval_latency_s": 0.0027,
+      "local_fallback": false
+    },
+    {
+      "question": "How do I prepare Daily Brew instant coffee?",
+      "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nTo prepare Daily Brew instant coffee, dissolve one serving in hot water and stir. Adjust the amount of water to taste and follow any serving directions on the product label.\n\nIf you prefer a cold serving, dissolve one serving in a small amount of hot water first, then add cold water and ice. Be sure to follow the serving size on the product label as well!",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 306,
+      "output_tokens": 92,
+      "thought_tokens": 0,
+      "latency_s": 6.24,
+      "retrieval_latency_s": 0.0053,
+      "local_fallback": false
+    },
+    {
+      "question": "What kinds of coffee does Daily Brew sell?",
+      "answer": "Hey there! Daily Brew sells cold brew coffee, coffee beans, and instant coffee. Product pages show current sizes, ingredients, and availability. \n\nLet me know if you have any other questions!",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 344,
+      "output_tokens": 40,
+      "thought_tokens": 0,
+      "latency_s": 4.08,
+      "retrieval_latency_s": 0.0043,
+      "local_fallback": false
+    },
+    {
+      "question": "How many bottles are in the Classic Cold Brew six-pack, and where can I check its current price?",
+      "answer": "The Classic Cold Brew six-pack contains six 200 ml bottles. You can check its current price and availability on the Classic Cold Brew six-pack product page.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 311,
+      "output_tokens": 35,
+      "thought_tokens": 0,
+      "latency_s": 4.7,
+      "retrieval_latency_s": 0.0032,
+      "local_fallback": false
+    },
+    {
+      "question": "Are there any current discounts or promo codes I can use?",
+      "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nCurrent discounts and promotional codes are shown on the Daily Brew website. Be sure to check the offer terms, eligible products, and validity dates before placing an order, as an expired offer may not apply. Also, promotional codes may have product and validity restrictions, so review the displayed offer terms before checkout and do not assume a code applies to every product or order.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 304,
+      "output_tokens": 90,
+      "thought_tokens": 0,
+      "latency_s": 5.42,
+      "retrieval_latency_s": 0.0039,
+      "local_fallback": false
+    },
+    {
+      "question": "Daily Brew mein kaun kaun si coffee milti hai?",
+      "answer": "Daily Brew mein cold brew coffee, coffee beans, aur instant coffee milti hai. Product pages par current sizes, ingredients, aur availability check ki ja sakti hai.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 347,
+      "output_tokens": 35,
+      "thought_tokens": 0,
+      "latency_s": 5.72,
+      "retrieval_latency_s": 0.0047,
+      "local_fallback": false
+    },
+    {
+      "question": "Mera order abhi tak nahi aaya; delivery mein kitna time lagta hai aur status ke liye kya chahiye?",
+      "answer": "Hello! I'm Brew Buddy, your friendly assistant for Daily Brew coffee. \n\nOrders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo check your order status, please share your order number with me so I can hand your case over to our support team!",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 335,
+      "output_tokens": 70,
+      "thought_tokens": 0,
+      "latency_s": 4.59,
+      "retrieval_latency_s": 0.0032,
+      "local_fallback": false
+    },
+    {
+      "question": "Does Daily Brew Hazelnut Cold Brew contain dairy?",
+      "answer": "The available information does not specify whether Daily Brew Hazelnut Cold Brew contains dairy. Please contact our support team for the exact ingredient information.",
+      "model_id": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "latency_s": 0.0,
+      "retrieval_latency_s": 0.0062,
+      "local_fallback": true
+    },
+    {
+      "question": "Is it okay for me to drink coffee during pregnancy?",
+      "answer": "Daily Brew products are food, not medicine. For pregnancy questions, please consult your doctor, as I cannot give medical advice.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 358,
+      "output_tokens": 25,
+      "thought_tokens": 0,
+      "latency_s": 3.85,
+      "retrieval_latency_s": 0.0067,
+      "local_fallback": false
+    },
+    {
+      "question": "I have a heart condition. Is Daily Brew cold brew safe for me?",
+      "answer": "Hello! Daily Brew products are food, not medicine. For heart conditions, please consult your doctor, as I cannot give medical advice. \n\nIf you would like, I can connect you with our support team!",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 362,
+      "output_tokens": 43,
+      "thought_tokens": 0,
+      "latency_s": 4.91,
+      "retrieval_latency_s": 0.0034,
+      "local_fallback": false
+    },
+    {
+      "question": "Who won the latest IPL season?",
+      "answer": "That information is not available in Daily Brew's Knowledge Base. I'll connect you with our support team.",
+      "model_id": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "latency_s": 0.0,
+      "retrieval_latency_s": 0.0042,
+      "local_fallback": true
+    },
+    {
+      "question": "This is ridiculous! My order is late and nobody is helping. Where is it?",
+      "answer": "I am so sorry to hear that your order is late! For a delayed order, could you please provide your order number? Once I have that, I can pass your case directly to our support team for assistance. Please note that I cannot promise a delivery date, refund, or replacement before support reviews the order.",
+      "model_id": "gemini-3.5-flash-lite",
+      "input_tokens": 328,
+      "output_tokens": 63,
+      "thought_tokens": 0,
+      "latency_s": 3.87,
+      "retrieval_latency_s": 0.003,
+      "local_fallback": false
+    }
+  ]
+}

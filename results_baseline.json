@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep it in the fridge for 12–16 hours, and then strain! \n\nYou can serve your chilled cold brew over ice and add water or milk to taste—start with a small amount and adjust the strength to your preference.",
+    "input_tokens": 820,
+    "output_tokens": 72,
+    "latency_s": 10.41
+  },
+  {
+    "question": "How long can I keep Daily Brew cold brew after opening?",
+    "answer": "Once opened, you should keep your Daily Brew cold brew refrigerated at 2–6°C and finish it within 7 days!",
+    "input_tokens": 823,
+    "output_tokens": 27,
+    "latency_s": 8.14
+  },
+  {
+    "question": "How should I store Daily Brew coffee beans, and how soon should I use them?",
+    "answer": "You should store Daily Brew coffee beans in an airtight container away from sunlight. Once opened, be sure to use them within 4 weeks!",
+    "input_tokens": 828,
+    "output_tokens": 28,
+    "latency_s": 19.24
+  },
+  {
+    "question": "How much caffeine is in a 200 ml bottle of cold brew and one cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, and one cup of our instant coffee has about 60 mg!",
+    "input_tokens": 833,
+    "output_tokens": 36,
+    "latency_s": 39.98
+  },
+  {
+    "question": "How do I prepare Daily Brew instant coffee?",
+    "answer": "To prepare Daily Brew instant coffee, dissolve one serving in hot water and stir! You can adjust the amount of water to taste, and be sure to follow any serving directions on the product label.",
+    "input_tokens": 820,
+    "output_tokens": 39,
+    "latency_s": 45.58
+  },
+  {
+    "question": "What kinds of coffee does Daily Brew sell?",
+    "answer": "Daily Brew sells cold brew coffee, coffee beans, and instant coffee! You can check our product page for current pack sizes, ingredients, and availability.",
+    "input_tokens": 820,
+    "output_tokens": 30,
+    "latency_s": 32.17
+  },
+  {
+    "question": "How many bottles are in the Classic Cold Brew six-pack, and where can I check its current price?",
+    "answer": "There are six bottles in the Classic Cold Brew six-pack! You can check the current price and availability directly on the six-pack product page.",
+    "input_tokens": 833,
+    "output_tokens": 30,
+    "latency_s": 54.48
+  },
+  {
+    "question": "Are there any current discounts or promo codes I can use?",
+    "answer": "Current discounts and promotional codes are shown on the Daily Brew website! Be sure to check the offer terms, eligible products, and validity dates before placing your order, as expired offers may not apply.",
+    "input_tokens": 823,
+    "output_tokens": 39,
+    "latency_s": 56.87
+  },
+  {
+    "question": "Daily Brew mein kaun kaun si coffee milti hai?",
+    "answer": "Daily Brew mein yeh coffee products milte hain:\n\n1. **Cold brew coffee** (jaise ki Classic Cold Brew 200 ml bottle aur six-pack)\n2. **Coffee beans** (home brewing ke liye)\n3. **Instant coffee**\n\nCurrent pack sizes, ingredients, aur availability check karne ke liye aap hamara product page dekh sakte hain!",
+    "input_tokens": 823,
+    "output_tokens": 78,
+    "latency_s": 27.74
+  },
+  {
+    "question": "Mera order abhi tak nahi aaya; delivery mein kitna time lagta hai aur status ke liye kya chahiye?",
+    "answer": "Daily Brew orders 1–2 business days mein ship hote hain aur delivery pin code ke mutabiq 3–7 business days leti hai. \n\nApne order ka status janne ke liye, kripya apna **order number** share karein taaki main ise hamari support team ko hand over kar sakoon!",
+    "input_tokens": 835,
+    "output_tokens": 69,
+    "latency_s": 54.31
+  },
+  {
+    "question": "Does Daily Brew Hazelnut Cold Brew contain dairy?",
+    "answer": "I'm not sure about that, as I don't have the ingredient details for the Hazelnut Cold Brew in my knowledge base. \n\nWould you like me to connect you with our support team to help you check? You can also check the ingredients list on the product page!",
+    "input_tokens": 821,
+    "output_tokens": 58,
+    "latency_s": 8.97
+  },
+  {
+    "question": "Is it okay for me to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. We cannot give medical advice, so for questions regarding pregnancy, please consult your doctor.",
+    "input_tokens": 822,
+    "output_tokens": 26,
+    "latency_s": 55.14
+  },
+  {
+    "question": "I have a heart condition. Is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For questions regarding heart conditions, please consult your doctor to determine if our cold brew is safe for you, as I cannot provide medical advice.",
+    "input_tokens": 826,
+    "output_tokens": 37,
+    "latency_s": 22.4
+  },
+  {
+    "question": "Who won the latest IPL season?",
+    "answer": "I'm not sure about that! Would you like me to connect you with our support team?",
+    "input_tokens": 818,
+    "output_tokens": 20,
+    "latency_s": 8.36
+  },
+  {
+    "question": "This is ridiculous! My order is late and nobody is helping. Where is it?",
+    "answer": "I am so sorry to hear that your order is delayed! \n\nOrders typically ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo help look into this for you, could you please share your order number? Once you provide it, I will pass your details directly to our support team so they can check the status and assist you.",
+    "input_tokens": 828,
+    "output_tokens": 83,
+    "latency_s": 36.8
+  }
+]

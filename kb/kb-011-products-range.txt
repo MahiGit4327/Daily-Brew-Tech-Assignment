@@ -1,0 +1,3 @@
+id: kb-011
+topic: products
+text: Daily Brew sells cold brew coffee, coffee beans, and instant coffee. Check the product page for current pack sizes, ingredients, and availability.

@@ -1,0 +1,3 @@
+id: kb-018
+topic: offers
+text: Promotional codes may have product and validity restrictions. Review the displayed offer terms before checkout, and do not assume a code applies to every product or order.

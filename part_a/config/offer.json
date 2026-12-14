@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "message": "Flat 15% off with code BREW15",
+  "code": "BREW15",
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-31",
+  "timezone": "Asia/Kolkata"
+}

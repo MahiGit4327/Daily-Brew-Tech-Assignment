@@ -1,0 +1,50 @@
+{
+  "product_name": "Daily Brew Hazelnut Cold Brew",
+  "pack_size": "200 ml × 6 pack (illustrative sample)",
+  "price_inr": 600,
+  "mrp_inr": 660,
+  "benefits": [
+    "Ready to serve chilled.",
+    "Illustrative six-bottle format for convenient portions.",
+    "Can be poured over ice for a cold coffee serving."
+  ],
+  "ingredients": [
+    "Water",
+    "Coffee",
+    "Hazelnut flavouring (illustrative sample)"
+  ],
+  "ingredients_note": "Illustrative sample only. Confirm exact ingredients and allergen information from the final package label; no dairy status is asserted here.",
+  "serving_instructions": "Serve chilled or pour over ice. Follow the final package directions.",
+  "faqs": [
+    {
+      "question": "How should I serve it?",
+      "answer": "Serve chilled or over ice, following the final package directions."
+    },
+    {
+      "question": "What is the pack size?",
+      "answer": "This sample listing illustrates six 200 ml bottles; confirm the actual pack size before publication."
+    },
+    {
+      "question": "Where can I confirm the ingredients and allergens?",
+      "answer": "Check the final product package or contact Daily Brew support for confirmed ingredient and allergen information."
+    },
+    {
+      "question": "Is the listed price final?",
+      "answer": "No. The price and MRP in this file are illustrative sample values and must be confirmed before publication."
+    }
+  ],
+  "reviews": {
+    "label": "Sample reviews — not verified customer testimonials",
+    "items": [
+      {
+        "rating": 5,
+        "text": "A convenient chilled coffee with a hazelnut-style flavour."
+      },
+      {
+        "rating": 4,
+        "text": "Easy to pour over ice for an afternoon drink."
+      }
+    ]
+  },
+  "sample_data_note": "All Hazelnut listing details in this file are illustrative samples pending product confirmation. Reviews are not verified customer testimonials."
+}
